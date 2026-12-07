@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Tuyển sinh lớp 10 năm 2027 | Trường Hưng Phát</title>
+<style>
+:root {
+  --orange:#f58220;
+  --orange-dark:#df690d;
+  --orange-light:#fff0e1;
+  --orange-pale:#fffaf5;
+  --dark:#493629;
+  --text:#55483f;
+  --border:#f2dfcd;
+  --shadow:0 3px 10px rgba(130,75,30,.06);
+  --header-height:58px;
+}
+* {
+  box-sizing:border-box;
+  font-family:"Times New Roman",Times,serif !important;
+  -webkit-tap-highlight-color:transparent;
+}
+html {
+  width:100%;
+  height:auto;
+  scroll-behavior:smooth;
+  scroll-padding-top:calc(var(--header-height) + 8px);
+  -webkit-text-size-adjust:100%;
+  overflow-x:clip;
+}
+body {
+  width:100%;
+  height:auto;
+  margin:0;
+  padding:0;
+  color:var(--text);
+  background:#fff;
+  font-size:14.5px;
+  line-height:1.5;
+  overflow-x:clip;
+  overflow-y:visible;
+  -webkit-overflow-scrolling:touch;
+  overscroll-behavior-y:auto;
+}
+#hungphat {
+  width:100%;
+  height:auto;
+  position:relative;
+  overflow-x:clip;
+}
+#hungphat img, #hungphat iframe { max-width:100%; }
+.container { width:94%; max-width:1160px; padding:0 10px; margin:0 auto; }
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:7px 15px;
+  background:linear-gradient(135deg,#ffad50,#f47712);
+  color:#fff !important;
+  text-decoration:none !important;
+  font-weight:900;
+  font-size:13.5px;
+  border:0;
+  border-radius:22px;
+  cursor:pointer;
+  transition:background .18s ease, transform .18s ease;
+  white-space:nowrap;
+  touch-action:manipulation;
+}
+.btn:hover { background:linear-gradient(135deg,#f58220,#d95e08); }
+@keyframes regPulseBlink {
+  0%, 76%, 100% {
+    transform:translateZ(0) scale(1);
+    box-shadow:0 2px 6px rgba(232,102,5,.22);
+  }
+  85% {
+    transform:translateZ(0) scale(1.04);
+    box-shadow:0 4px 12px rgba(245,130,32,.38);
+  }
+}
+.btn-blink {
+  animation:regPulseBlink 4s infinite ease-in-out;
+  will-change:transform;
+}
+.btn-blink:hover { animation-play-state:paused; }
+/* HEADER */
+.header {
+  position:-webkit-sticky;
+  position:sticky;
+  top:0;
+  z-index:999;
+  width:100%;
+  background:rgba(255,255,255,.98);
+  border-bottom:2px solid var(--orange);
+  box-shadow:0 2px 6px rgba(0,0,0,.05);
+  transform:translateZ(0);
+}
+.nav {
+  width:100%;
+  max-width:1280px;
+  min-height:58px;
+  margin:auto;
+  padding:4px 18px;
+  display:grid;
+  grid-template-columns:72px minmax(0,1fr) 134px;
+  align-items:center;
+  gap:14px;
+}
+.logo { display:flex; align-items:center; justify-content:center; width:70px; height:44px; flex-shrink:0; }
+.logo img { display:block; width:100%; height:100%; object-fit:contain; }
+.menu { display:flex; justify-content:center; align-items:center; gap:10px; min-width:0; }
+.menu a {
+  color:var(--dark);
+  text-decoration:none;
+  font-size:13.5px;
+  font-weight:900;
+  padding:6px 11px;
+  border-radius:18px;
+  white-space:nowrap;
+  transition:background .18s ease, color .18s ease;
+  touch-action:manipulation;
+}
+.menu a:hover, .menu a:focus { color:var(--orange-dark); background:var(--orange-light); }
+.nav > .btn { width:134px; min-height:36px; font-size:12.5px; padding:6px 12px; }
+/* BANNER */
+.hero { width:100%; background:#fff5e9; overflow:hidden; }
+.hero img { display:block; width:100%; height:auto; max-height:none; margin:auto; object-fit:contain; }
+/* CÁC SECTION CHUNG */
+.section {
+  width:100%;
+  padding:20px 0;
+  height:auto;
+  min-height:0;
+  scroll-margin-top:calc(var(--header-height) + 8px);
+}
+.section.soft { background:var(--orange-pale); }
+.heading { text-align:center; max-width:740px; margin:0 auto 12px; }
+.heading h2 { color:var(--orange-dark); font-size:clamp(19px,2vw,25px); font-weight:900; line-height:1.25; margin:2px 0; }
+.heading h2:after { content:""; display:block; width:40px; height:2.5px; background:var(--orange); margin:5px auto 0; border-radius:10px; }
+.heading p { color:#75675d; font-size:14px; line-height:1.45; margin:4px 0 0; }
+/* GIỚI THIỆU */
+.intro-hungphat { padding:18px 0; background:#fff; height:auto; scroll-margin-top:calc(var(--header-height) + 8px); }
+.intro-container { width:94%; max-width:1160px; margin:auto; }
+.intro-heading { text-align:center; margin-bottom:12px; }
+.intro-heading h2 { color:var(--orange-dark); font-size:clamp(19px,2vw,25px); font-weight:900; margin:0 0 2px; text-transform:uppercase; }
+.intro-heading p { color:var(--dark); font-size:15px; margin:0; }
+.intro-content { display:grid; grid-template-columns:1.08fr 0.92fr; gap:18px; align-items:center; }
+.intro-text { font-size:14.5px; line-height:1.55; text-align:justify; color:#554a42; }
+.intro-text p { margin:0 0 7px; }
+.intro-text strong { color:var(--orange-dark); font-weight:900; }
+.intro-video {
+  position:relative;
+  width:100%;
+  height:0;
+  padding-bottom:56.25%;
+  background:#fff0e1;
+  overflow:hidden;
+  border:2px solid var(--orange-light);
+  border-radius:10px;
+  box-shadow:var(--shadow);
+  cursor:pointer;
+}
+.intro-video iframe,
+.video-poster {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  border:0;
+  display:block;
+}
+.intro-video iframe {
+  width:100%;
+  height:100%;
+}
+.video-poster {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.video-poster img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.video-play-btn {
+  position:absolute;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:9px 16px;
+  background:rgba(245,130,32,0.96);
+  color:#fff;
+  font-size:13.5px;
+  font-weight:900;
+  border:1.5px solid #fff;
+  border-radius:24px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.25);
+  cursor:pointer;
+  touch-action:manipulation;
+  transition:transform 0.18s ease, background 0.18s ease;
+}
+.intro-video:hover .video-play-btn {
+  transform:scale(1.05);
+  background:var(--orange-dark);
+}
+/* LÝ DO CHỌN TRƯỜNG */
+.reasons-section { background:#fff5ec; padding:20px 0; height:auto; scroll-margin-top:calc(var(--header-height) + 8px); }
+.reasons-container { width:94%; max-width:1160px; margin:auto; }
+.reasons-heading { text-align:center; margin:0 auto 14px; max-width:740px; }
+.reasons-heading h2 { color:var(--orange-dark); font-size:clamp(19px,2vw,25px); font-weight:900; text-transform:uppercase; margin:0 0 3px; }
+.reasons-heading p { color:#66564a; font-size:14px; margin:0; }
+.reason-timeline { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.reason-timeline:before { content:""; position:absolute; top:0; bottom:0; left:50%; width:2.5px; transform:translateX(-50%); background:var(--orange); border-radius:4px; }
+.reason-column { display:flex; flex-direction:column; gap:9px; min-width:0; }
+.reason-card {
+  position:relative;
+  min-height:78px;
+  padding:10px 14px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:11px;
+  box-shadow:0 2px 6px rgba(130,75,30,.04);
+}
+.reason-card h3 { color:var(--orange-dark); font-size:15px; font-weight:900; margin:0 0 3px; }
+.reason-card p { color:var(--text); font-size:13.5px; line-height:1.45; margin:0; }
+.reason-number {
+  position:absolute;
+  top:50%;
+  width:42px;
+  height:28px;
+  transform:translateY(-50%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(135deg,#ffad50,#ed7414);
+  color:#fff;
+  font-size:15px;
+  font-weight:900;
+  z-index:3;
+  border-radius:7px 16px 16px 7px;
+}
+.reason-left .reason-number { right:-32px; }
+.reason-right .reason-number { left:-32px; border-radius:16px 7px 7px 16px; }
+.reason-photo { width:100%; overflow:hidden; background:var(--orange-light); height:155px; border-radius:10px; }
+.reason-photo img { display:block; width:100%; height:100%; object-fit:cover; }
+/* CƠ SỞ VẬT CHẤT */
+.campus-grid { display:grid; grid-template-columns:1.08fr 0.92fr; align-items:center; gap:18px; }
+.campus-grid > img { width:100%; height:265px; display:block; object-fit:cover; border-radius:11px; box-shadow:var(--shadow); border:2px solid var(--orange-light); }
+.campus-content { background:var(--orange-pale); border:1px solid var(--border); border-radius:11px; padding:16px 18px; box-shadow:var(--shadow); }
+.campus-content h3 { color:var(--orange-dark); font-size:17.5px; margin:0 0 6px; }
+.campus-content p { line-height:1.5; font-size:14.5px; margin:0 0 8px; }
+/* GALLERY HÌNH ẢNH HOẠT ĐỘNG */
+.gallery-section {
+  position:relative;
+  padding:20px 0;
+  background:linear-gradient(180deg, #fffaf5 0%, #fff5eb 100%);
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  scroll-margin-top:calc(var(--header-height) + 8px);
+}
+.gallery-heading { text-align:center; margin-bottom:12px; }
+.gallery-heading h2 { font-size:clamp(18px, 2vw, 24px); font-weight:900; color:var(--dark); text-transform:uppercase; margin:0; letter-spacing:0.3px; }
+.gallery-heading h2 span { color:var(--orange-dark); }
+.gallery-slider-wrap { position:relative; max-width:1100px; margin:0 auto; padding:0 36px; }
+.gallery-slide { display:none; }
+.gallery-slide.active { display:block; }
+.gallery-mosaic { display:grid; grid-template-columns:1.25fr 0.85fr 0.85fr 0.85fr; grid-template-rows:105px 105px 105px; gap:8px; }
+.g-item { border-radius:9px; overflow:hidden; box-shadow:0 2px 7px rgba(130, 75, 30, 0.08); border:1.5px solid #fff; background:var(--orange-light); }
+.g-item img { width:100%; height:100%; object-fit:cover; display:block; }
+.g-1 { grid-column:1 / 2; grid-row:1 / 3; }
+.g-2 { grid-column:1 / 2; grid-row:3 / 4; }
+.g-3 { grid-column:2 / 3; grid-row:1 / 2; }
+.g-4 { grid-column:2 / 3; grid-row:2 / 3; }
+.g-5 { grid-column:2 / 3; grid-row:3 / 4; }
+.g-6 { grid-column:3 / 5; grid-row:1 / 3; }
+.g-7 { grid-column:3 / 4; grid-row:3 / 4; }
+.g-8 { grid-column:4 / 5; grid-row:3 / 4; }
+.gallery-arrow { position:absolute; top:50%; transform:translateY(-50%); width:30px; height:30px; border:none; background:transparent; color:var(--dark); font-size:24px; font-weight:bold; cursor:pointer; display:flex; align-items:center; justify-content:center; user-select:none; touch-action:manipulation; }
+.gallery-arrow:hover { color:var(--orange-dark); }
+.gallery-arrow.prev { left:2px; }
+.gallery-arrow.next { right:2px; }
+.gallery-dots { display:flex; justify-content:center; align-items:center; gap:8px; margin-top:10px; }
+.gallery-dot { width:9px; height:9px; border-radius:50%; border:none; background:var(--orange); opacity:0.45; cursor:pointer; padding:0; touch-action:manipulation; }
+.gallery-dot.active { background:#d91e5b; opacity:1; }
+/* THÔNG TIN TUYỂN SINH */
+.admission-box { width:100%; max-width:900px; margin:auto; padding:14px 18px; border:1px solid var(--border); border-top:3px solid var(--orange); border-radius:11px; background:#fff; box-shadow:var(--shadow); }
+.admission-box h3 { color:var(--orange-dark); font-size:16px; margin:8px 0 3px; }
+.admission-box h3:first-child { margin-top:0; }
+.admission-box ul { padding-left:18px; margin:2px 0 6px; }
+.admission-box li { line-height:1.48; margin:2px 0; font-size:14px; }
+/* PHIẾU ĐĂNG KÝ TUYỂN SINH */
+.hp-reg-section {
+  width: 100%;
+  padding: 32px 0;
+  background: linear-gradient(180deg, #fff5e9 0%, #ffedd8 100%);
+  scroll-margin-top: calc(var(--header-height) + 8px);
+}
+.hp-reg-section, .hp-reg-section * {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif !important;
+}
+.hp-reg-wrap {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  align-items: center;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+.hp-reg-visual { text-align: center; min-width: 0; }
+.hp-reg-visual img {
+  width: 100%;
+  max-width: 410px;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: drop-shadow(0 8px 16px rgba(185, 78, 8, 0.08));
+}
+.hp-trust-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+.hp-trust-badge {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #f2dfcd;
+  color: #55483f;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+.hp-form-card {
+  min-width: 0;
+  max-width: 100%;
+  background: #ffffff;
+  border: 1.5px solid #f2dfcd;
+  border-top: 4px solid #f58220;
+  border-radius: 16px;
+  padding: 24px 26px;
+  box-shadow: 0 10px 30px rgba(130, 75, 30, 0.09);
+}
+.hp-form-header { text-align: center; margin-bottom: 18px; }
+.hp-form-header h2 {
+  color: #df690d;
+  font-size: 21px;
+  font-weight: 800;
+  margin: 0 0 4px;
+  text-transform: uppercase;
+}
+.hp-form-header p { color: #6e5f55; font-size: 13.5px; margin: 0; }
+.hp-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  position: relative;
+}
+.hp-stepper::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 15%;
+  right: 15%;
+  height: 2px;
+  background: #f2dfcd;
+  z-index: 1;
+}
+.hp-step-item {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 50%;
+  text-align: center;
+}
+.hp-step-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fff0e1;
+  border: 2px solid #f2dfcd;
+  color: #8c7a6e;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5px;
+  transition: all 0.25s ease;
+}
+.hp-step-item.active .hp-step-circle,
+.hp-step-item.done .hp-step-circle {
+  background: #f58220;
+  border-color: #f58220;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(245, 130, 32, 0.3);
+}
+.hp-step-label { font-size: 12.5px; font-weight: 700; color: #8c7a6e; }
+.hp-step-item.active .hp-step-label { color: #df690d; }
+.hp-form-step { display: none; animation: hpFadeIn 0.25s ease; }
+.hp-form-step.active { display: block; }
+@keyframes hpFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hp-grid-2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.hp-field {
+  min-width: 0;
+  max-width: 100%;
+  margin-bottom: 13px;
+}
+.hp-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #493629;
+  margin-bottom: 5px;
+}
+.hp-field label span.req { color: #d93025; }
+.hp-input, .hp-select, .hp-textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1.5px solid #e6d3c3;
+  border-radius: 9px;
+  font-size: 16px;
+  color: #332922;
+  background: #fffdfb;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+/* Fix riêng cho input type="date" trên iOS Safari và điện thoại */
+input[type="date"].hp-input {
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 44px;
+  height: 44px;
+  line-height: 22px;
+  text-align: left;
+  overflow: hidden;
+}
+input[type="date"].hp-input::-webkit-date-and-time-value {
+  text-align: left;
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+.hp-input:focus, .hp-select:focus, .hp-textarea:focus {
+  border-color: #f58220;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(245, 130, 32, 0.14);
+}
+.hp-input.error, .hp-select.error { border-color: #d93025; background: #fff8f8; }
+.hp-error-msg { color: #d93025; font-size: 12px; margin-top: 3px; display: none; }
+.hp-field.has-error .hp-error-msg { display: block; }
+.hp-btn-row { display: flex; gap: 10px; margin-top: 16px; }
+.hp-btn-primary {
+  flex: 1;
+  padding: 12px 18px;
+  background: linear-gradient(135deg, #ff9d3b, #df690d);
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 800;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(223, 105, 13, 0.25);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.hp-btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(223, 105, 13, 0.35);
+}
+.hp-btn-primary:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+.hp-btn-back {
+  padding: 12px 16px;
+  background: #fff0e1;
+  color: #df690d;
+  font-size: 14px;
+  font-weight: 700;
+  border: 1px solid #f2dfcd;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.hp-security-note {
+  text-align: center;
+  font-size: 12px;
+  color: #7d6d62;
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.hp-success-box { display: none; text-align: center; padding: 16px 8px; }
+.hp-success-icon {
+  width: 56px;
+  height: 56px;
+  background: #e6f6ec;
+  color: #1e8e3e;
+  font-size: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+.hp-success-box h3 { color: #1e8e3e; font-size: 19px; margin: 0 0 6px; }
+.hp-success-box p { color: #55483f; font-size: 14px; line-height: 1.5; margin: 0 0 14px; }
+/* LIÊN HỆ & BẢN ĐỒ */
+.contact-section { background:#fff; height:auto; padding:20px 0 22px; clear:both; position:relative; }
+.contact-grid-new { display:grid; grid-template-columns:1fr 1fr; gap:16px; align-items:stretch; }
+.contact-info { padding:14px 15px; background:var(--orange-pale); border:1px solid var(--border); border-radius:11px; box-shadow:var(--shadow); display:flex; flex-direction:column; justify-content:space-between; }
+.contact-item { display:flex; align-items:flex-start; gap:9px; padding:7px 0; border-bottom:1px solid var(--border); }
+.contact-item:first-child { padding-top:0; }
+.contact-item:last-of-type { border-bottom:none; }
+.contact-icon { flex:0 0 32px; width:32px; height:32px; display:flex; align-items:center; justify-content:center; background:var(--orange-light); border-radius:8px; font-size:16px; }
+.contact-item h3 { color:var(--orange-dark); font-size:14.5px; margin:0 0 1px; }
+.contact-item p { color:var(--text); font-size:13.5px; line-height:1.42; margin:0; overflow-wrap:break-word; word-break:break-word; }
+.contact-item a { color:var(--orange-dark); font-weight:700; text-decoration:none; }
+.contact-item a:hover { text-decoration:underline; }
+.contact-buttons { margin-top:8px; }
+.contact-map { padding:9px; background:#fff; border:1px solid var(--border); border-radius:11px; box-shadow:var(--shadow); }
+.map-title { display:flex; align-items:center; gap:8px; padding:1px 3px 6px; }
+.map-title > span { font-size:18px; }
+.map-title h3 { color:var(--orange-dark); font-size:15px; margin:0; }
+.map-title p { color:var(--text); font-size:12.5px; margin:1px 0 0; }
+.map-frame-wrap { position:relative; width:100%; border-radius:8px; overflow:hidden; touch-action:pan-y; }
+.contact-map iframe { display:block; width:100%; height:225px; border:0; border-radius:8px; }
+.map-touch-guard { display:none; }
+.map-direction { display:block; padding:6px 4px 1px; color:var(--orange-dark); font-weight:900; font-size:13.5px; text-align:center; text-decoration:none; }
+/* FOOTER */
+.footer {
+  background:linear-gradient(135deg,#d95e08,#f58220);
+  color:#fff;
+  padding:15px 14px calc(18px + env(safe-area-inset-bottom));
+  text-align:center;
+  border-top:2.5px solid #ffbd7c;
+  height:auto;
+  min-height:0;
+}
+.footer strong { display:block; font-size:17.5px; color:#fff; line-height:1.25; margin-bottom:3px; }
+.footer p { color:#fff5eb; font-size:13px; line-height:1.4; margin:2px 0; overflow-wrap:break-word; }
+.footer a { color:#fff0d9; text-decoration:none; font-weight:bold; }
+.footer a:hover { text-decoration:underline; }
+/* RESPONSIVE */
+@media (max-width:1100px) {
+  .container { width:96%; }
+  .nav { grid-template-columns:66px minmax(0,1fr) 120px; gap:8px; padding:4px 12px; }
+  .logo { width:64px; height:42px; }
+  .menu { gap:5px; }
+  .menu a { font-size:12.5px; padding:5px 7px; }
+  .nav > .btn { width:120px; padding:6px 8px; font-size:12px; }
+}
+@media (max-width:980px) {
+  .gallery-mosaic { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
+  .g-1, .g-2, .g-3, .g-4, .g-5, .g-6, .g-7, .g-8 { grid-column:auto; grid-row:auto; height:125px; }
+  .g-6 { grid-column:1 / -1; height:155px; }
+  .hp-reg-wrap { grid-template-columns: 1fr; max-width: 580px; }
+  .hp-reg-visual { order: 2; }
+  .hp-reg-visual img { max-width: 290px; }
+  .hp-form-card { order: 1; padding: 20px 16px; }
+}
+@media (max-width:850px) {
+  :root { --header-height:88px; }
+  html { scroll-padding-top:94px; }
+  .btn-blink { animation:none; }
+  .nav { display:flex; flex-wrap:wrap; justify-content:space-between; min-height:auto; padding:5px 10px; gap:4px; }
+  .logo { width:64px; height:40px; }
+  .nav > .btn { margin-left:auto; width:auto; }
+  .menu {
+    order:3;
+    flex-basis:100%;
+    width:100%;
+    gap:6px;
+    justify-content:flex-start;
+    overflow-x:auto;
+    overflow-y:hidden;
+    white-space:nowrap;
+    padding:3px 0 3px;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+    -webkit-overflow-scrolling:touch;
+    touch-action:pan-x;
+  }
+  .menu::-webkit-scrollbar { display:none; }
+  .menu a { flex-shrink:0; font-size:12.5px; padding:5px 9px; }
+  .intro-content { grid-template-columns:1fr; gap:12px; }
+  .intro-video { max-width:560px; margin:auto; }
+  .reason-timeline { gap:14px; }
+  .reason-card { padding:9px 12px; }
+  .reason-card h3 { font-size:14px; }
+  .reason-card p { font-size:13px; }
+  .reason-number { width:38px; height:26px; font-size:14px; }
+  .reason-left .reason-number { right:-27px; }
+  .reason-right .reason-number { left:-27px; }
+  .contact-grid-new { grid-template-columns:1fr; gap:12px; }
+  .map-touch-guard {
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    position:absolute;
+    inset:0;
+    z-index:2;
+    padding-bottom:6px;
+    background:linear-gradient(to top, rgba(0,0,0,0.22) 0%, transparent 35%);
+    cursor:pointer;
+    touch-action:pan-y;
+  }
+  .map-touch-guard span {
+    background:rgba(255,255,255,0.95);
+    color:var(--dark);
+    font-size:11.5px;
+    font-weight:700;
+    padding:4px 10px;
+    border-radius:14px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.18);
+  }
+  .map-frame-wrap.unlocked .map-touch-guard { display:none; }
+}
+@media (max-width:600px) {
+  :root { --header-height:84px; }
+  html { scroll-padding-top:90px; }
+  body { font-size:14px; }
+  .container { width:100%; padding:0 8px; }
+  .nav { padding:5px 8px; }
+  .logo { width:58px; height:36px; }
+  .nav > .btn { font-size:11px; padding:5px 10px; }
+  .menu { gap:5px; }
+  .menu a { font-size:12px; padding:4px 8px; }
+  .hero img { width:100%; height:auto; max-height:none; object-fit:contain; }
+  .section { padding:14px 0; }
+  .heading { margin-bottom:8px; }
+  .heading h2, .intro-heading h2, .reasons-heading h2 { font-size:18px; }
+  .heading p { font-size:13px; }
+  .intro-hungphat { padding:14px 0; }
+  .intro-container { width:95%; }
+  .intro-heading { margin-bottom:8px; }
+  .intro-heading p { font-size:13.5px; }
+  .intro-text { font-size:13.5px; line-height:1.48; }
+  .reasons-section { padding:14px 0; }
+  .reasons-container { width:95%; }
+  .reasons-heading { margin-bottom:8px; }
+  .reasons-heading p { font-size:13px; }
+  .reason-timeline { display:flex; flex-direction:column; gap:7px; }
+  .reason-timeline:before { display:none; }
+  .reason-column { gap:7px; }
+  .reason-card { min-height:auto; padding:9px 10px 9px 44px; border-radius:9px; }
+  .reason-card h3 { font-size:13.5px; }
+  .reason-card p { font-size:13px; line-height:1.42; }
+  .reason-number { left:6px !important; right:auto !important; top:9px; transform:none; width:32px; height:24px; font-size:13px; border-radius:6px; }
+  .reason-left, .reason-right { display:contents; }
+  .reason-photo { height:130px; }
+  .campus-grid, .contact-grid-new { grid-template-columns:1fr !important; gap:10px; }
+  .campus-grid > img { height:185px; }
+  .campus-content { padding:12px; }
+  .campus-content h3 { font-size:16px; }
+  .campus-content p { font-size:13.5px; }
+  .gallery-section { padding:14px 0; }
+  .gallery-slider-wrap { padding:0 22px; }
+  .gallery-arrow { width:22px; font-size:20px; }
+  .g-1, .g-2, .g-3, .g-4, .g-5, .g-7, .g-8 { height:95px; }
+  .g-6 { height:125px; }
+  .admission-box { padding:11px 10px; }
+  .admission-box h3 { font-size:14.5px; }
+  .admission-box li { font-size:13px; }
+  .hp-grid-2 { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hp-form-header h2 { font-size: 18px; }
+  .contact-section { padding:14px 0 18px; }
+  .contact-info { padding:11px 10px; }
+  .contact-item { gap:8px; padding:6px 0; }
+  .contact-icon { flex:0 0 28px; width:28px; height:28px; font-size:14px; }
+  .contact-item h3 { font-size:13.5px; }
+  .contact-item p { font-size:13px; }
+  .contact-buttons .btn { width:100%; font-size:12px; padding:7px 12px; }
+  .contact-map { padding:7px; }
+  .map-title h3 { font-size:14px; }
+  .map-title p { font-size:12px; }
+  .contact-map iframe { height:185px; }
+  .map-direction { font-size:12.5px; padding:5px 4px 1px; }
+  .footer { padding:13px 10px calc(16px + env(safe-area-inset-bottom)); }
+  .footer strong { font-size:15.5px; }
+  .footer p { font-size:12px; }
+}
+@media (max-width:380px) {
+  .logo { width:54px; height:34px; }
+  .nav > .btn { font-size:10.5px; padding:5px 8px; }
+  .menu { gap:5px; }
+  .menu a { font-size:11.5px; padding:4px 7px; }
+  .heading h2 { font-size:17px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .btn-blink { animation:none; }
+}
+html, body, #hungphat, #hungphat section, #hungphat footer { max-height:none !important; }
+#hungphat img, #hungphat iframe { max-width:100%; }
+</style>
+</head>
+<body>
+<div id="hungphat">
+  <header class="header" id="mainHeader">
+    <div class="nav">
+      <a class="logo" href="#trangchu" aria-label="Trang chủ Hưng Phát">
+        <img src="https://drive.google.com/thumbnail?id=1E6fnks3s2jgbjuFIHWMbMGzHeBxAR1oT&sz=w300" alt="Logo Trường Hưng Phát" decoding="async">
+      </a>
+      <nav class="menu" aria-label="Menu chính">
+        <a href="#trangchu">Trang chủ</a>
+        <a href="#gioithieu">Giới thiệu</a>
+        <a href="#lydo">Lý do chọn trường</a>
+        <a href="#coso">Cơ sở vật chất</a>
+        <a href="#hinhanh">Hình ảnh</a>
+        <a href="#tuyensinh">Tuyển sinh</a>
+        <a href="#lienhe">Liên hệ</a>
+      </nav>
+      <a href="#dangky" class="btn btn-blink">ĐĂNG KÝ NGAY</a>
+    </div>
+  </header>
+  <section class="hero" id="trangchu">
+    <img src="https://drive.google.com/thumbnail?id=1WmZlHB3hxnWTyx2fApAZ7yXDXCNeJRQP&sz=w1280" alt="Banner tuyển sinh lớp 10 Trường Hưng Phát" fetchpriority="high" decoding="async">
+  </section>
+  <section class="intro-hungphat" id="gioithieu">
+    <div class="intro-container">
+      <div class="intro-heading">
+        <h2>TRƯỜNG TH, THCS &amp; THPT HƯNG PHÁT</h2>
+        <p>Hành trình xây dựng và phát triển</p>
+      </div>
+      <div class="intro-content">
+        <div class="intro-text">
+          <p><strong>Trường Tiểu học – THCS – THPT Hưng Phát</strong> luôn chú trọng xây dựng môi trường giáo dục thân thiện, hiện đại và chất lượng, tạo điều kiện để học sinh phát triển toàn diện về kiến thức, kỹ năng và phẩm chất.</p>
+          <p>Với sự tận tâm của đội ngũ cán bộ, giáo viên, nhân viên cùng tinh thần ham học hỏi của các thế hệ học sinh, nhà trường không ngừng đổi mới phương pháp giảng dạy, nâng cao chất lượng giáo dục và xây dựng môi trường học tập tích cực, an toàn, thân thiện.</p>
+          <p><strong>Hưng Phát – nơi mỗi học sinh được quan tâm, đồng hành và phát triển năng lực của bản thân.</strong> Nhà trường hướng tới mục tiêu giúp các em tự tin, sáng tạo, có trách nhiệm và sẵn sàng bước vào tương lai.</p>
+          <a href="#tuyensinh" class="btn">TÌM HIỂU TUYỂN SINH</a>
+        </div>
+        <div class="intro-video" id="introVideoBox" onclick="loadIntroVideo()">
+          <div class="video-poster">
+            <img src="https://drive.google.com/thumbnail?id=1Z0Z3z_T7kDLNw3SJ-QWgRhwz7OvupkAH&sz=w800" alt="Video giới thiệu Trường Hưng Phát" loading="lazy" decoding="async">
+            <button type="button" class="video-play-btn" aria-label="Phát video giới thiệu">▶ Xem video giới thiệu</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="reasons-section" id="lydo">
+    <div class="reasons-container">
+      <div class="reasons-heading">
+        <h2>LÝ DO NÊN CHỌN TRƯỜNG HƯNG PHÁT?</h2>
+        <p>Hưng Phát hướng tới xây dựng môi trường học tập thân thiện, tích cực và phát triển toàn diện cho học sinh.</p>
+      </div>
+      <div class="reason-timeline">
+        <div class="reason-column reason-left">
+          <div class="reason-card">
+            <span class="reason-number">01</span>
+            <h3>MÔI TRƯỜNG HỌC TẬP THÂN THIỆN</h3>
+            <p>Xây dựng môi trường học tập tích cực, an toàn, thân thiện, tạo điều kiện để học sinh tự tin học tập và phát triển bản thân.</p>
+          </div>
+          <div class="reason-card">
+            <span class="reason-number">02</span>
+            <h3>CHÚ TRỌNG CHẤT LƯỢNG GIÁO DỤC</h3>
+            <p>Quan tâm đổi mới phương pháp dạy học, củng cố kiến thức, phát huy năng lực và khơi dậy tinh thần chủ động, sáng tạo trong mỗi học sinh.</p>
+          </div>
+          <div class="reason-photo">
+            <img src="https://drive.google.com/thumbnail?id=1BXq7_xdK66bmYLRsiSBK3HU21HKeozkU&sz=w800" alt="Hoạt động tại Trường Hưng Phát" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="reason-column reason-right">
+          <div class="reason-photo">
+            <img src="https://drive.google.com/thumbnail?id=16dn0POe3ul0KhV9NrLxIOBlAzG13cNGW&sz=w800" alt="Hoạt động học tập tại Trường Hưng Phát" loading="lazy" decoding="async">
+          </div>
+          <div class="reason-card">
+            <span class="reason-number">03</span>
+            <h3>PHÁT TRIỂN KỸ NĂNG VÀ NĂNG LỰC</h3>
+            <p>Khuyến khích học sinh tham gia các hoạt động học tập, trải nghiệm và hoạt động tập thể để rèn luyện kỹ năng, sự tự tin và tinh thần hợp tác.</p>
+          </div>
+          <div class="reason-card">
+            <span class="reason-number">04</span>
+            <h3>ĐỒNG HÀNH CÙNG GIA ĐÌNH</h3>
+            <p>Tăng cường sự phối hợp giữa nhà trường và phụ huynh, cùng quan tâm, hỗ trợ và tạo điều kiện tốt nhất cho quá trình học tập, trưởng thành của học sinh.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="coso">
+    <div class="container">
+      <div class="heading">
+        <h2>CƠ SỞ VẬT CHẤT</h2>
+        <p>Không gian học tập và sinh hoạt tại Trường Hưng Phát.</p>
+      </div>
+      <div class="campus-grid">
+        <img src="https://drive.google.com/thumbnail?id=1Z0Z3z_T7kDLNw3SJ-QWgRhwz7OvupkAH&sz=w900" alt="Cơ sở vật chất Trường Hưng Phát" loading="lazy" decoding="async">
+        <div class="campus-content">
+          <h3>Không gian học tập hiện đại</h3>
+          <p>Trường Hưng Phát chú trọng xây dựng môi trường học tập khang trang, sạch đẹp, an toàn và thân thiện.</p>
+          <p>Nhà trường hướng tới tạo điều kiện thuận lợi cho hoạt động dạy học, vui chơi và phát triển của học sinh.</p>
+          <a href="#dangky" class="btn">ĐĂNG KÝ TUYỂN SINH</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="gallery-section" id="hinhanh">
+    <div class="container">
+      <div class="gallery-heading">
+        <h2>MỘT SỐ HÌNH ẢNH VỀ <span>TRƯỜNG HƯNG PHÁT</span></h2>
+      </div>
+      <div class="gallery-slider-wrap">
+        <button type="button" class="gallery-arrow prev" onclick="changeGallerySlide(-1)" aria-label="Trang trước">&#10094;</button>
+        <div class="gallery-slide active">
+          <div class="gallery-mosaic">
+            <div class="g-item g-1"><img src="https://drive.google.com/thumbnail?id=1c8L1S3j8Dwkzdlb4SpCos8lwj_wekKWD&sz=w700" alt="Hoạt động ngoại khóa Trường Hưng Phát" loading="lazy" decoding="async"></div>
+            <div class="g-item g-2"><img src="https://drive.google.com/thumbnail?id=1s98eTKMq--pjuMhrqHye_Ea1pgydmCOw&sz=w600" alt="Hoạt động học tập tại trường" loading="lazy" decoding="async"></div>
+            <div class="g-item g-3"><img src="https://drive.google.com/thumbnail?id=1ykO3htz7LhjahU2lGbIe5cc8tt-wX-1E&sz=w600" alt="Chương trình trao tặng quà Xuân 2026" loading="lazy" decoding="async"></div>
+            <div class="g-item g-4"><img src="https://drive.google.com/thumbnail?id=1roqtJdmqic2FLrfEmf7l0f-OvkF5nQLg&sz=w600" alt="Hoạt động tập thể học sinh" loading="lazy" decoding="async"></div>
+            <div class="g-item g-5"><img src="https://drive.google.com/thumbnail?id=1ueSlZaIpl4eIdb-Ic6NKe00S6OkkfpvZ&sz=w600" alt="Sự kiện tại Trường Hưng Phát" loading="lazy" decoding="async"></div>
+            <div class="g-item g-6"><img src="https://drive.google.com/thumbnail?id=18r43d6tAvqtkmiSQhM0jARPAn406w2jY&sz=w800" alt="Chương trình văn nghệ chào mừng 20/11" loading="lazy" decoding="async"></div>
+            <div class="g-item g-7"><img src="https://drive.google.com/thumbnail?id=1Sp9x0jG2-FhEg5nkpk0g5yP34F9Ly_LP&sz=w600" alt="Tiết mục văn nghệ học sinh" loading="lazy" decoding="async"></div>
+            <div class="g-item g-8"><img src="https://drive.google.com/thumbnail?id=1Yld41-3G6Ekkzj1OO3hW9SJtWU45BD_7&sz=w600" alt="Lễ chào cờ đầu tuần" loading="lazy" decoding="async"></div>
+          </div>
+        </div>
+        <div class="gallery-slide" id="gallerySlide2">
+          <div class="gallery-mosaic">
+            <div class="g-item g-1"><img data-src="https://drive.google.com/thumbnail?id=1IyzG26duq_23dk63W0OYKf0nduD08t8i&sz=w700" alt="Lễ kỷ niệm 44 năm ngày Nhà giáo Việt Nam" decoding="async"></div>
+            <div class="g-item g-2"><img data-src="https://drive.google.com/thumbnail?id=1PxU_wHkXk9NiNfk3Q8731KwpaSg7gBEG&sz=w600" alt="Hoạt động sân trường Hưng Phát" decoding="async"></div>
+            <div class="g-item g-3"><img data-src="https://drive.google.com/thumbnail?id=113tSvYrJVXQZbTLjSt3lumoc8mTb0isv&sz=w600" alt="Giờ học của học sinh Hưng Phát" decoding="async"></div>
+            <div class="g-item g-4"><img data-src="https://drive.google.com/thumbnail?id=1svtPVnujcGTSYk1dhl7S1TtYwAwMGZ9g&sz=w600" alt="Hoạt động trải nghiệm học sinh" decoding="async"></div>
+            <div class="g-item g-5"><img data-src="https://drive.google.com/thumbnail?id=1OYd9mV_NeX1P4lHCPLyo5IlXK44YSTSq&sz=w600" alt="Khoảnh khắc học đường Hưng Phát" decoding="async"></div>
+            <div class="g-item g-6"><img data-src="https://drive.google.com/thumbnail?id=1v0X_JGLUDEu3nhAtXlzrzcwkwQtR_Ufz&sz=w800" alt="Sân khấu Lễ kỷ niệm 20/11 Trường Hưng Phát" decoding="async"></div>
+            <div class="g-item g-7"><img data-src="https://drive.google.com/thumbnail?id=1dehw2I3fDIE7cMXWeFb1JUvBv-asl8Ee&sz=w600" alt="Tập thể lớp 11D tại lễ kỷ niệm" decoding="async"></div>
+            <div class="g-item g-8"><img data-src="https://drive.google.com/thumbnail?id=1ykO3htz7LhjahU2lGbIe5cc8tt-wX-1E&sz=w600" alt="Hoạt động thiện nguyện nhà trường" decoding="async"></div>
+          </div>
+        </div>
+        <button type="button" class="gallery-arrow next" onclick="changeGallerySlide(1)" aria-label="Trang sau">&#10095;</button>
+      </div>
+      <div class="gallery-dots">
+        <button type="button" class="gallery-dot active" onclick="goToGallerySlide(0)" aria-label="Trang 1"></button>
+        <button type="button" class="gallery-dot" onclick="goToGallerySlide(1)" aria-label="Trang 2"></button>
+      </div>
+    </div>
+  </section>
+  <section class="section soft" id="tuyensinh">
+    <div class="container">
+      <div class="heading">
+        <h2>THÔNG TIN TUYỂN SINH LỚP 10 NĂM 2027</h2>
+        <p>Trường Tiểu học – THCS – THPT Hưng Phát chào đón các em học sinh bước vào hành trình học tập mới.</p>
+      </div>
+      <div class="admission-box">
+        <h3>1. Đối tượng tuyển sinh</h3>
+        <ul>
+          <li>Học sinh đã tốt nghiệp THCS hoặc hoàn thành chương trình THCS theo quy định.</li>
+        </ul>
+        <h3>2. Các phương thức tuyển sinh</h3>
+        <ul>
+          <li>Xét tuyển theo kết quả điểm thi vào lớp 10 năm 2027.</li>
+          <li>Xét tuyển theo kết quả học tập học bạ (học lực đạt, rèn luyện từ khá trở lên).</li>
+          <li>Xét tuyển thẳng theo quy định.</li>
+        </ul>
+        <h3>3. Hồ sơ dự tuyển</h3>
+        <ul>
+          <li>Đơn đăng ký xét tuyển theo mẫu của nhà trường.</li>
+          <li>Bản sao có chứng thực học bạ THCS và bằng tốt nghiệp THCS (nếu có).</li>
+          <li>Giấy khai sinh, bản sao có chứng thực Thẻ căn cước/CCCD, ảnh 3x4 (02 ảnh), giấy chứng nhận ưu tiên (nếu có) và lệ phí xét tuyển theo quy định.</li>
+        </ul>
+        <h3>4. Thời gian và địa điểm nhận hồ sơ</h3>
+        <ul>
+          <li>Đợt 1: 01/03 – 31/05/2027 • Đợt 2: 01/06 – 31/07/2027 • Đợt 3: 01/08 – 31/08/2027.</li>
+          <li>Địa điểm: Nộp trực tiếp hoặc gửi bưu điện đến <strong>Văn phòng Truyền thông - Tuyển sinh Trường TH, THCS &amp; THPT Hưng Phát, Thôn Trữ La, xã Cẩm Giàng, thành phố Hải Phòng.</strong></li>
+        </ul>
+        <p style="color:#df690d;font-weight:bold;text-align:center;margin:8px 0 9px;font-size:14px">Quý phụ huynh vui lòng liên hệ nhà trường để được tư vấn và xác nhận thông tin tuyển sinh.</p>
+        <div style="text-align:center">
+          <a href="#dangky" class="btn">ĐĂNG KÝ TUYỂN SINH NGAY →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- PHIẾU ĐĂNG KÝ TUYỂN SINH -->
+  <section class="hp-reg-section" id="dangky">
+    <div class="hp-reg-wrap">
+      <div class="hp-reg-visual">
+        <img src="https://drive.google.com/thumbnail?id=13M7fdaMUXStQ9R4hhodP6hcktdBCX308&sz=w1200" alt="Học sinh Trường Hưng Phát" loading="lazy" decoding="async">
+        <div class="hp-trust-badges">
+          <span class="hp-trust-badge">✓ Xác nhận hồ sơ trong 24h</span>
+          <span class="hp-trust-badge">✓ Bảo mật thông tin tuyệt đối</span>
+          <span class="hp-trust-badge">✓ Tư vấn 1:1 miễn phí</span>
+        </div>
+      </div>
+      <div class="hp-form-card">
+        <div class="hp-form-header">
+          <h2>Đăng ký xét tuyển lớp 10 (2027)</h2>
+          <p>Hoàn thành 2 bước ngắn gọn để nhận tư vấn và giữ chỉ tiêu xét tuyển</p>
+        </div>
+        <div class="hp-stepper" id="hpStepper">
+          <div class="hp-step-item active" id="stepInd1">
+            <div class="hp-step-circle">1</div>
+            <div class="hp-step-label">Thông tin học sinh</div>
+          </div>
+          <div class="hp-step-item" id="stepInd2">
+            <div class="hp-step-circle">2</div>
+            <div class="hp-step-label">Phụ huynh &amp; Xét tuyển</div>
+          </div>
+        </div>
+        <form id="hpAdmissionForm" novalidate>
+          <!-- BƯỚC 1 -->
+          <div class="hp-form-step active" id="hpStep1">
+            <div class="hp-field" id="fieldStudentName">
+              <label for="studentName">Họ và tên học sinh <span class="req">*</span></label>
+              <input type="text" id="studentName" class="hp-input" placeholder="Ví dụ: Nguyễn Văn An" required>
+              <div class="hp-error-msg">Vui lòng nhập họ và tên học sinh.</div>
+            </div>
+            <div class="hp-grid-2">
+              <div class="hp-field" id="fieldDob">
+                <label for="dob">Ngày tháng năm sinh <span class="req">*</span></label>
+                <input type="date" id="dob" class="hp-input" value="2012-01-01" required>
+                <div class="hp-error-msg">Vui lòng chọn ngày sinh.</div>
+              </div>
+              <div class="hp-field">
+                <label for="gender">Giới tính</label>
+                <select id="gender" class="hp-select">
+                  <option value="Nam">Nam</option>
+                  <option value="Nữ">Nữ</option>
+                </select>
+              </div>
+            </div>
+            <div class="hp-field" id="fieldSchool">
+              <label for="secondarySchool">Trường THCS đang theo học <span class="req">*</span></label>
+              <input type="text" id="secondarySchool" class="hp-input" placeholder="Ví dụ: Trường THCS Cẩm Giàng" required>
+              <div class="hp-error-msg">Vui lòng nhập tên trường THCS của học sinh.</div>
+            </div>
+            <div class="hp-btn-row">
+              <button type="button" class="hp-btn-primary" onclick="hpNextStep()">Tiếp tục sang Bước 2 →</button>
+            </div>
+          </div>
+          <!-- BƯỚC 2 -->
+          <div class="hp-form-step" id="hpStep2">
+            <div class="hp-field" id="fieldMethod">
+              <label for="admissionMethod">Phương thức đăng ký xét tuyển <span class="req">*</span></label>
+              <select id="admissionMethod" class="hp-select" required>
+                <option value="Xét tuyển theo học bạ THCS">Xét tuyển theo kết quả học bạ THCS</option>
+                <option value="Xét tuyển theo điểm thi vào lớp 10">Xét tuyển theo kết quả điểm thi vào lớp 10 (2027)</option>
+                <option value="Xét tuyển thẳng theo quy định">Xét tuyển thẳng theo quy định</option>
+                <option value="Đăng ký nhận tư vấn thêm">Cần nhà trường tư vấn phương thức phù hợp</option>
+              </select>
+            </div>
+            <div class="hp-grid-2">
+              <div class="hp-field" id="fieldParentName">
+                <label for="parentName">Họ tên Phụ huynh <span class="req">*</span></label>
+                <input type="text" id="parentName" class="hp-input" placeholder="Nhập họ tên phụ huynh" required>
+                <div class="hp-error-msg">Vui lòng nhập tên phụ huynh.</div>
+              </div>
+              <div class="hp-field" id="fieldPhone">
+                <label for="phone">Số điện thoại liên hệ <span class="req">*</span></label>
+                <input type="tel" id="phone" class="hp-input" placeholder="Ví dụ: 0912345678" required>
+                <div class="hp-error-msg">Vui lòng nhập số điện thoại hợp lệ (10 số).</div>
+              </div>
+            </div>
+            <div class="hp-field">
+              <label for="note">Ghi chú hoặc câu hỏi gửi nhà trường (không bắt buộc)</label>
+              <textarea id="note" class="hp-textarea" rows="2" placeholder="Ví dụ: Muốn tìm hiểu về xe đưa đón, học phí hoặc đăng ký tham quan trường..."></textarea>
+            </div>
+            <div class="hp-btn-row">
+              <button type="button" class="hp-btn-back" onclick="hpPrevStep()">← Quay lại</button>
+              <button type="submit" class="hp-btn-primary" id="hpSubmitBtn">HOÀN TẤT ĐĂNG KÝ XÉT TUYỂN</button>
+            </div>
+          </div>
+          <div class="hp-security-note">
+            🔒 Thông tin được gửi trực tiếp đến Hội đồng Tuyển sinh Trường Hưng Phát.
+          </div>
+        </form>
+        <div class="hp-success-box" id="hpSuccessBox">
+          <div class="hp-success-icon">✓</div>
+          <h3>ĐĂNG KÝ THÀNH CÔNG!</h3>
+          <p id="hpSuccessMessage">Cảm ơn quý phụ huynh đã đăng ký xét tuyển cho em <strong id="confirmStudentName"></strong> vào lớp 10 Trường TH, THCS &amp; THPT Hưng Phát.<br>Cán bộ tuyển sinh sẽ liên hệ qua số <strong id="confirmPhone"></strong> trong thời gian sớm nhất.</p>
+          <button type="button" class="hp-btn-back" onclick="hpResetForm()">Đăng ký thêm hồ sơ khác</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- LIÊN HỆ -->
+  <section class="section contact-section" id="lienhe">
+    <div class="container">
+      <div class="heading">
+        <h2>THÔNG TIN LIÊN HỆ</h2>
+        <p>Trường Hưng Phát luôn sẵn sàng đồng hành và hỗ trợ quý phụ huynh trong quá trình tuyển sinh.</p>
+      </div>
+      <div class="contact-grid-new">
+        <div class="contact-info">
+          <div>
+            <div class="contact-item">
+              <div class="contact-icon">🏫</div>
+              <div>
+                <h3>TRƯỜNG TH, THCS &amp; THPT HƯNG PHÁT</h3>
+                <p>Đơn vị giáo dục đồng hành cùng học sinh.</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h3>ĐIỆN THOẠI TUYỂN SINH</h3>
+                <p><a href="tel:0904398685">0904 398 685</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">🌐</div>
+              <div>
+                <h3>WEBSITE NHÀ TRƯỜNG</h3>
+                <p><a href="https://th-thcs-thpthungphat.haiphong.edu.vn/" target="_blank" rel="noopener">th-thcs-thpthungphat.haiphong.edu.vn</a></p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h3>ĐỊA CHỈ NHÀ TRƯỜNG</h3>
+                <p>Thôn Trữ La, xã Cẩm Giàng, thành phố Hải Phòng.</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-buttons">
+            <a href="https://th-thcs-thpthungphat.haiphong.edu.vn/" target="_blank" rel="noopener" class="btn">TRUY CẬP WEBSITE TRƯỜNG</a>
+          </div>
+        </div>
+        <div class="contact-map">
+          <div class="map-title">
+            <span>📍</span>
+            <div>
+              <h3>BẢN ĐỒ CHỈ ĐƯỜNG</h3>
+              <p>Thôn Trữ La, xã Cẩm Giàng, thành phố Hải Phòng</p>
+            </div>
+          </div>
+          <div class="map-frame-wrap" id="mapFrameWrap" onclick="this.classList.add('unlocked')">
+            <div class="map-touch-guard"><span>Chạm vào đây để di chuyển bản đồ</span></div>
+            <iframe src="https://www.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng+TH,+THCS+%26+THPT+H%C6%B0ng+Ph%C3%A1t+C%E1%BA%A9m+Gi%C3%A0ng+H%E1%BA%A3i+D%C6%B0%C6%A1ng&output=embed" title="Bản đồ Trường Hưng Phát" loading="lazy"></iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Th%C3%B4n+Tr%E1%BB%AF+La,+x%C3%A3+C%E1%BA%A9m+Gi%C3%A0ng,+H%E1%BA%A3i+Ph%C3%B2ng" target="_blank" rel="noopener" class="map-direction">Mở trên Google Maps →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <strong>TRƯỜNG TH, THCS &amp; THPT HƯNG PHÁT</strong>
+    <p>Địa chỉ: Thôn Trữ La, xã Cẩm Giàng, thành phố Hải Phòng</p>
+    <p>Hotline tuyển sinh: <a href="tel:0904398685">0904 398 685</a> • Website: <a href="https://th-thcs-thpthungphat.haiphong.edu.vn/" target="_blank" rel="noopener">th-thcs-thpthungphat.haiphong.edu.vn</a></p>
+  </footer>
+</div>
+<script>
+function loadIntroVideo() {
+  const box = document.getElementById('introVideoBox');
+  if (!box || box.dataset.loaded === '1') return;
+  box.dataset.loaded = '1';
+  box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/ZpFwSpTfTXE?autoplay=1&playsinline=1&rel=0&modestbranding=1" title="Video giới thiệu Trường Hưng Phát" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+}
+let currentGalleryIdx = 0;
+function showGallerySlide(index) {
+  const slides = document.querySelectorAll('.gallery-slide');
+  const dots = document.querySelectorAll('.gallery-dot');
+  if (!slides.length) return;
+  if (index >= slides.length) currentGalleryIdx = 0;
+  else if (index < 0) currentGalleryIdx = slides.length - 1;
+  else currentGalleryIdx = index;
+  if (currentGalleryIdx === 1) {
+    const slide2 = document.getElementById('gallerySlide2');
+    if (slide2 && !slide2.dataset.loaded) {
+      slide2.querySelectorAll('img[data-src]').forEach(img => {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      });
+      slide2.dataset.loaded = '1';
+    }
+  }
+  slides.forEach((slide, i) => slide.classList.toggle('active', i === currentGalleryIdx));
+  dots.forEach((dot, i) => dot.classList.toggle('active', i === currentGalleryIdx));
+}
+function changeGallerySlide(step) { showGallerySlide(currentGalleryIdx + step); }
+function goToGallerySlide(index) { showGallerySlide(index); }
+window.addEventListener('scroll', function() {
+  const mapWrap = document.getElementById('mapFrameWrap');
+  if (mapWrap && mapWrap.classList.contains('unlocked')) {
+    mapWrap.classList.remove('unlocked');
+  }
+}, { passive: true });
+/* LOGIC MULTI-STEP FORM & GỬI DỮ LIỆU VỀ GOOGLE APPS SCRIPT */
+const HP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzjSm1jEOBW7qA921Pac5x7n3A0IXoa-CdZ2pRt6bI-kn5UoXlFGytGY_NT2whNxUNz3A/exec";
+function hpValidateField(fieldId, inputId, customCheck) {
+  const wrap = document.getElementById(fieldId);
+  const input = document.getElementById(inputId);
+  const val = input.value.trim();
+  const isValid = customCheck ? customCheck(val) : val.length > 0;
+  wrap.classList.toggle("has-error", !isValid);
+  input.classList.toggle("error", !isValid);
+  return isValid;
+}
+function hpNextStep() {
+  const v1 = hpValidateField("fieldStudentName", "studentName");
+  const v2 = hpValidateField("fieldDob", "dob");
+  const v3 = hpValidateField("fieldSchool", "secondarySchool");
+  if (!v1 || !v2 || !v3) return;
+  document.getElementById("hpStep1").classList.remove("active");
+  document.getElementById("hpStep2").classList.add("active");
+  document.getElementById("stepInd1").classList.remove("active");
+  document.getElementById("stepInd1").classList.add("done");
+  document.getElementById("stepInd2").classList.add("active");
+}
+function hpPrevStep() {
+  document.getElementById("hpStep2").classList.remove("active");
+  document.getElementById("hpStep1").classList.add("active");
+  document.getElementById("stepInd2").classList.remove("active");
+  document.getElementById("stepInd1").classList.remove("done");
+  document.getElementById("stepInd1").classList.add("active");
+}
+document.getElementById("hpAdmissionForm").addEventListener("submit", async function(e) {
+  e.preventDefault();
+  const vParent = hpValidateField("fieldParentName", "parentName");
+  const vPhone = hpValidateField("fieldPhone", "phone", (val) => /^(0|\+84)[35789][0-9]{8}$/.test(val.replace(/\s+/g, "")));
+  if (!vParent || !vPhone) return;
+  const submitBtn = document.getElementById("hpSubmitBtn");
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Đang gửi hồ sơ...";
+  const methodVal = document.getElementById("admissionMethod").value;
+  const noteVal = document.getElementById("note").value.trim();
+  // Gửi đồng thời cả tên khóa cũ và mới để tương thích mọi phiên bản Apps Script
+  const payload = {
+    studentName: document.getElementById("studentName").value.trim(),
+    dob: document.getElementById("dob").value,
+    gender: document.getElementById("gender").value,
+    secondarySchool: document.getElementById("secondarySchool").value.trim(),
+    method: methodVal,
+    admissionMethod: methodVal,
+    parentName: document.getElementById("parentName").value.trim(),
+    phone: document.getElementById("phone").value.trim(),
+    notes: noteVal,
+    note: noteVal
+  };
+  try {
+    const res = await fetch(HP_SCRIPT_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    let result = null;
+    try {
+      result = await res.json();
+    } catch (_) {
+      result = null;
+    }
+    if (result && result.status === "error") {
+      alert(result.message || "Có lỗi xảy ra khi lưu hồ sơ.");
+      return;
+    }
+    const codeText = (result && result.dossierCode)
+      ? `<br>Mã hồ sơ của bạn là: <strong>${result.dossierCode}</strong>.`
+      : "";
+    document.getElementById("hpSuccessMessage").innerHTML =
+      `Cảm ơn quý phụ huynh đã đăng ký xét tuyển cho em <strong>${payload.studentName}</strong> vào lớp 10 Trường TH, THCS &amp; THPT Hưng Phát.${codeText}<br>Cán bộ tuyển sinh sẽ liên hệ qua số <strong>${payload.phone}</strong> trong thời gian sớm nhất.`;
+    document.getElementById("hpAdmissionForm").style.display = "none";
+    document.getElementById("hpStepper").style.display = "none";
+    document.getElementById("hpSuccessBox").style.display = "block";
+  } catch (err) {
+    alert("Có lỗi kết nối mạng. Quý phụ huynh vui lòng thử lại hoặc gọi trực tiếp Hotline 0904 398 685.");
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = "HOÀN TẤT ĐĂNG KÝ XÉT TUYỂN";
+  }
+});
+function hpResetForm() {
+  document.getElementById("hpAdmissionForm").reset();
+  document.getElementById("hpSuccessBox").style.display = "none";
+  document.getElementById("hpStepper").style.display = "flex";
+  document.getElementById("hpAdmissionForm").style.display = "block";
+  hpPrevStep();
+}
+</script>
+</body>
+</html>
